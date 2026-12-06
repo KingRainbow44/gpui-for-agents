@@ -1,0 +1,22 @@
+{
+  "family": "iA Writer Quattro S",
+  "files": [
+    {
+      "file": "iAWriterQuattroS-Regular.ttf",
+      "weight": 400,
+      "sha256": "6e367e0e00e057d383680ffae7b64f520d06e1f96abd28bddd67d424fee8e8df",
+      "url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Quattro/Static/iAWriterQuattroS-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "iAWriterQuattroS-Bold.ttf",
+      "weight": 700,
+      "sha256": "40dbb1ffed472cdc96a0133073bc777a40782883678b80dfd31677d5963b72b9",
+      "url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Quattro/Static/iAWriterQuattroS-Bold.ttf",
+      "variable": false,
+      "gpui_weight": 400
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Quattro/LICENSE.md",
+  "upstream": "https://github.com/iaolo/iA-Fonts"
+}

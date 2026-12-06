@@ -1,0 +1,35 @@
+{
+  "family": "Work Sans",
+  "files": [
+    {
+      "file": "WorkSans-Regular.ttf",
+      "weight": 400,
+      "sha256": "c4df840f74d05fddda0e716c9991f6d176bb278e43c39c8817760bbcbfdad3c5",
+      "url": "https://raw.githubusercontent.com/weiweihuanghuang/Work-Sans/b35c81086186162164947bd39574683073d9b268/fonts/ttf/WorkSans-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "WorkSans-Medium.ttf",
+      "weight": 500,
+      "sha256": "46bd48f4185ed341f24600527a7506aa84263cfe2f1a61fa9485076b5c95026f",
+      "url": "https://raw.githubusercontent.com/weiweihuanghuang/Work-Sans/b35c81086186162164947bd39574683073d9b268/fonts/ttf/WorkSans-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "WorkSans-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "083b456dcbd3f8b1227ee1db508c8a247a85a0f7d1ffe3396589b7ab4641359e",
+      "url": "https://raw.githubusercontent.com/weiweihuanghuang/Work-Sans/b35c81086186162164947bd39574683073d9b268/fonts/ttf/WorkSans-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "WorkSans-Bold.ttf",
+      "weight": 700,
+      "sha256": "e32ca4477095e3b259915d3db0b2acd1091e9d142706a54ba3eb2dcc54184c41",
+      "url": "https://raw.githubusercontent.com/weiweihuanghuang/Work-Sans/b35c81086186162164947bd39574683073d9b268/fonts/ttf/WorkSans-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/weiweihuanghuang/Work-Sans/b35c81086186162164947bd39574683073d9b268/OFL.txt",
+  "upstream": "https://github.com/weiweihuanghuang/Work-Sans"
+}

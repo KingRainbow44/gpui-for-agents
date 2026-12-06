@@ -1,0 +1,35 @@
+{
+  "family": "Schibsted Grotesk",
+  "files": [
+    {
+      "file": "SchibstedGrotesk-Regular.ttf",
+      "weight": 400,
+      "sha256": "e2cc0926fd159816bd934df5875000077e5ec8b1f9cd18154fe4d3e482b03b42",
+      "url": "https://raw.githubusercontent.com/googlefonts/schibsted-grotesk/d485f61f105e1b3935f4d21dfb4d371359798603/fonts/ttf/SchibstedGrotesk-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "SchibstedGrotesk-Medium.ttf",
+      "weight": 500,
+      "sha256": "b93b0fb5b1adaa67fb323a1cc7e8609a1fbf7c42736f65bd9d0e83508fa52498",
+      "url": "https://raw.githubusercontent.com/googlefonts/schibsted-grotesk/d485f61f105e1b3935f4d21dfb4d371359798603/fonts/ttf/SchibstedGrotesk-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "SchibstedGrotesk-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "b9d93d5f737a3afdc9ec47ce97968ca41450413f741900927c382b8707798854",
+      "url": "https://raw.githubusercontent.com/googlefonts/schibsted-grotesk/d485f61f105e1b3935f4d21dfb4d371359798603/fonts/ttf/SchibstedGrotesk-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "SchibstedGrotesk-Bold.ttf",
+      "weight": 700,
+      "sha256": "d1d1ed9301f19a994161b0b763db11cce356204477e81bf3434d2f5dd85905e0",
+      "url": "https://raw.githubusercontent.com/googlefonts/schibsted-grotesk/d485f61f105e1b3935f4d21dfb4d371359798603/fonts/ttf/SchibstedGrotesk-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/schibsted-grotesk/d485f61f105e1b3935f4d21dfb4d371359798603/OFL.txt",
+  "upstream": "https://github.com/googlefonts/schibsted-grotesk"
+}

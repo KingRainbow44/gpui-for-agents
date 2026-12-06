@@ -1,0 +1,35 @@
+{
+  "family": "IBM Plex Mono",
+  "files": [
+    {
+      "file": "IBMPlexMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "7c6fbddca4b700be918f5f6183d9bd4464fa427fe435f0b480d77fe2bb8c5a43",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "98fbd727aae340b236955879dabed4d991aac9e8e90b3b2a67ce4a59221cc97c",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "f04d7c488ddf7d1fa99f2574efc3406ea4cbe17bb1af3a1ab960f84d0c96a172",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "74e5eedcfa4596497d34e19023cabdabd3a8c852b903007a5654a59591a72ffb",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/LICENSE.txt",
+  "upstream": "https://github.com/IBM/plex"
+}

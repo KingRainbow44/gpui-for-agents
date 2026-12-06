@@ -1,0 +1,35 @@
+{
+  "family": "Newsreader 16pt",
+  "files": [
+    {
+      "file": "Newsreader16pt-Regular.ttf",
+      "weight": 400,
+      "sha256": "0636887c9f72f77ce188f0b31029be58e65adae5a47e6d2887ad5020c2c75036",
+      "url": "https://raw.githubusercontent.com/productiontype/Newsreader/cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155/fonts/static/ttf/Newsreader16pt-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "Newsreader16pt-Medium.ttf",
+      "weight": 500,
+      "sha256": "ee2f66ee4c6c313acf211c952211f8c6c0c0d9fa6a17cd0ec0ceba13418b1aed",
+      "url": "https://raw.githubusercontent.com/productiontype/Newsreader/cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155/fonts/static/ttf/Newsreader16pt-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "Newsreader16pt-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "9e29bad1d5022c1a3d1822469a62dc9fa66cc41ba553f352530f867f84ba1c8f",
+      "url": "https://raw.githubusercontent.com/productiontype/Newsreader/cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155/fonts/static/ttf/Newsreader16pt-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "Newsreader16pt-Bold.ttf",
+      "weight": 700,
+      "sha256": "9e3d485293bb2f86d22f1a9bfb8d7213cff188270fa240b5084e27290746aea7",
+      "url": "https://raw.githubusercontent.com/productiontype/Newsreader/cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155/fonts/static/ttf/Newsreader16pt-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/productiontype/Newsreader/cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155/OFL.txt",
+  "upstream": "https://github.com/productiontype/Newsreader"
+}

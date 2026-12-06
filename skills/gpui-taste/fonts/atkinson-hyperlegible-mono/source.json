@@ -1,0 +1,35 @@
+{
+  "family": "Atkinson Hyperlegible Mono",
+  "files": [
+    {
+      "file": "AtkinsonHyperlegibleMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "2c9a7b9fabebd5c746a808d8a1ef2f52e618850caad6ec4fd9f5c48f56e1c1af",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next-mono/154d50362016cc3e873eb21d242cd0772384c8f9/fonts/ttf/AtkinsonHyperlegibleMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "43ee765e4c582789a77a032e0e8fb7ca119684ce99402df5f044f20afe84fb06",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next-mono/154d50362016cc3e873eb21d242cd0772384c8f9/fonts/ttf/AtkinsonHyperlegibleMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "6dafae0d4cd636b5ed1b91bde38e46308ff3a2299665f7c32a67f35925c2177d",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next-mono/154d50362016cc3e873eb21d242cd0772384c8f9/fonts/ttf/AtkinsonHyperlegibleMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "51ad68fafd7ec68051f64983c9c23182a7084268b5cdb0a154dbd53ade079da6",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next-mono/154d50362016cc3e873eb21d242cd0772384c8f9/fonts/ttf/AtkinsonHyperlegibleMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next-mono/154d50362016cc3e873eb21d242cd0772384c8f9/OFL.txt",
+  "upstream": "https://github.com/googlefonts/atkinson-hyperlegible-next-mono"
+}

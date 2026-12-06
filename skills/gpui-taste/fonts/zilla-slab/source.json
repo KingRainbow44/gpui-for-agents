@@ -1,0 +1,35 @@
+{
+  "family": "Zilla Slab",
+  "files": [
+    {
+      "file": "ZillaSlab-Regular.ttf",
+      "weight": 400,
+      "sha256": "41a4626844da9216b031308d4423045c765fe4231d99862d85d7d74509d37703",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/zillaslab/ZillaSlab-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "ZillaSlab-Medium.ttf",
+      "weight": 500,
+      "sha256": "04328e442f8c079a8c57e2cc3d06d1a2792bd34c377160c11de26cf149e3960b",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/zillaslab/ZillaSlab-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "ZillaSlab-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "c337e1d25bffc555988958ba3b9cf02264a5af60ecd0e8d7a2432566f014f453",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/zillaslab/ZillaSlab-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "ZillaSlab-Bold.ttf",
+      "weight": 700,
+      "sha256": "4ec3a04a4eef37074b42ef542e4d874e13646668cfe65256e0bf100441cf8719",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/zillaslab/ZillaSlab-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/zillaslab/OFL.txt",
+  "upstream": "https://github.com/mozilla/zilla-slab"
+}

@@ -1,0 +1,35 @@
+{
+  "family": "Hanken Grotesk",
+  "files": [
+    {
+      "file": "HankenGrotesk-Regular.ttf",
+      "weight": 400,
+      "sha256": "0a5c86e907f6d6cba528c3bfb0516b3f46c9524fa22f32f292109f25dc149b32",
+      "url": "https://raw.githubusercontent.com/googlefonts/hanken-grotesk/eff37d18946b018ad239cf5fd3992db5d19b82a0/fonts/ttf/HankenGrotesk-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "HankenGrotesk-Medium.ttf",
+      "weight": 500,
+      "sha256": "d14c46b4c5e9e65d2ce5fbc01e0dd3b342c8cdac624ef1e5174ef11c40dfea6b",
+      "url": "https://raw.githubusercontent.com/googlefonts/hanken-grotesk/eff37d18946b018ad239cf5fd3992db5d19b82a0/fonts/ttf/HankenGrotesk-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "HankenGrotesk-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "19ef1bdde3563a72e3a8387461f9e3eff33e6ae1ab3576e904db82fd99cf4f4a",
+      "url": "https://raw.githubusercontent.com/googlefonts/hanken-grotesk/eff37d18946b018ad239cf5fd3992db5d19b82a0/fonts/ttf/HankenGrotesk-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "HankenGrotesk-Bold.ttf",
+      "weight": 700,
+      "sha256": "db1917dede6e06e8b1cb307d5135f176a5846b24b4d59fbe59bab4741c30c146",
+      "url": "https://raw.githubusercontent.com/googlefonts/hanken-grotesk/eff37d18946b018ad239cf5fd3992db5d19b82a0/fonts/ttf/HankenGrotesk-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/hanken-grotesk/eff37d18946b018ad239cf5fd3992db5d19b82a0/OFL.txt",
+  "upstream": "https://github.com/googlefonts/hanken-grotesk"
+}

@@ -1,0 +1,35 @@
+{
+  "family": "Geist",
+  "files": [
+    {
+      "file": "Geist-Regular.ttf",
+      "weight": 400,
+      "sha256": "85a1c6b18a6b0a06dfe9fd4f6d6a5d4979f74ec861eaef4bc7868b5492b8a117",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/Geist/ttf/Geist-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "Geist-Medium.ttf",
+      "weight": 500,
+      "sha256": "3a3b36f0d0b981f4857f7f00eeef4a5ee123605575d362ab31ee7c19e3d11f2f",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/Geist/ttf/Geist-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "Geist-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "b9f52322d6d20a7ff1e7fe1310ff12ec851aebb83d24f8b4f1d4149298f489b2",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/Geist/ttf/Geist-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "Geist-Bold.ttf",
+      "weight": 700,
+      "sha256": "3f21f02b827228c3f0c5fb230d027b5a1a263013618e8052bc1b3c5692812c88",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/Geist/ttf/Geist-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/OFL.txt",
+  "upstream": "https://github.com/vercel/geist-font"
+}

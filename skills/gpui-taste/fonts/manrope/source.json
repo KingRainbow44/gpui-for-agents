@@ -1,0 +1,35 @@
+{
+  "family": "Manrope",
+  "files": [
+    {
+      "file": "manrope-regular.ttf",
+      "weight": 400,
+      "sha256": "d23d6eedf51dd495138aa1a83588027d4a63549cdfcc2fa5e0d8e84e09cf4cb1",
+      "url": "https://raw.githubusercontent.com/googlefonts/manrope/468c0dbe38efa331b80bfe9448256abe27be44c3/fonts/ttf/manrope-regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "manrope-medium.ttf",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "url": "https://raw.githubusercontent.com/googlefonts/manrope/468c0dbe38efa331b80bfe9448256abe27be44c3/fonts/ttf/manrope-medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "manrope-semibold.ttf",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "url": "https://raw.githubusercontent.com/googlefonts/manrope/468c0dbe38efa331b80bfe9448256abe27be44c3/fonts/ttf/manrope-semibold.ttf",
+      "variable": false
+    },
+    {
+      "file": "manrope-bold.ttf",
+      "weight": 700,
+      "sha256": "484d10f0683e9e9f588de978f70cd3ad17cb3522bc0ca6efc4491c83429d323c",
+      "url": "https://raw.githubusercontent.com/googlefonts/manrope/468c0dbe38efa331b80bfe9448256abe27be44c3/fonts/ttf/manrope-bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/manrope/468c0dbe38efa331b80bfe9448256abe27be44c3/OFL.txt",
+  "upstream": "https://github.com/googlefonts/manrope"
+}

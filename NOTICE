@@ -1,0 +1,99 @@
+This repository includes third-party material:
+
+vendor/gpui-kit/ (git submodule)
+  longbridge/gpui-kit at tag v0.12.0; install.sh uses its skills/gpui-kit and
+  skills/gpui-kit-design-guides. Code under the Apache License 2.0 (LICENSE-APACHE);
+  documentation under Creative Commons Attribution 4.0 (LICENSE-DOCS.md).
+  Copyright Longbridge. Unmodified; install.sh copies both licence files into each installed skill.
+
+vendor/rust-skills/ (git submodule)
+  leonardomso/rust-skills at the pinned revision, MIT License (vendor/rust-skills/LICENSE).
+  Copyright (c) 2025 Leonardo Maldonado. Unmodified.
+
+skills/gpui-taste/fonts/
+  33 font families (119 static .ttf files, 17.7 MB) for the gpui-taste type pairings, each
+  under the SIL Open Font License 1.1. Every file is unmodified from its source URL: that
+  URL and its SHA-256 are in fonts/<folder>/source.json, and `design.py check-library`
+  compares them. Each folder carries that family's licence as OFL.txt, with its copyright
+  and any Reserved Font Name (iA Writer, Plex and Source are). The OFL covers the fonts
+  only; it does not change the MIT licence of the rest of this repository. An app that
+  embeds a font must ship that font's OFL.txt with it. The URL under each family is its
+  project; where the files came from another repository, that one is named too.
+
+  Atkinson Hyperlegible Mono (fonts/atkinson-hyperlegible-mono/, 4 files)
+    https://github.com/googlefonts/atkinson-hyperlegible-next-mono
+  Atkinson Hyperlegible Next (fonts/atkinson-hyperlegible-next/, 4 files)
+    https://github.com/googlefonts/atkinson-hyperlegible-next
+  Barlow Semi Condensed (fonts/barlow-semi-condensed/, 4 files)
+    https://github.com/googlefonts/barlow
+    files from https://github.com/google/fonts (ofl/barlowsemicondensed)
+  Barlow (fonts/barlow/, 4 files)
+    https://github.com/googlefonts/barlow
+    files from https://github.com/google/fonts (ofl/barlow)
+  Bricolage Grotesque (fonts/bricolage-grotesque/, 4 files)
+    https://github.com/googlefonts/bricolage
+  DM Sans (fonts/dm-sans/, 4 files)
+    https://github.com/googlefonts/dm-fonts
+  Fraunces 9pt (fonts/fraunces/, 3 files)
+    https://github.com/undercasetype/Fraunces
+  Geist Mono (fonts/geist-mono/, 4 files)
+    https://github.com/vercel/geist-font
+  Geist (fonts/geist/, 4 files)
+    https://github.com/vercel/geist-font
+  Hanken Grotesk (fonts/hanken-grotesk/, 4 files)
+    https://github.com/googlefonts/hanken-grotesk
+  iA Writer Duo S (fonts/ia-writer-duo-s/, 2 files)
+    https://github.com/iaolo/iA-Fonts
+  iA Writer Mono S (fonts/ia-writer-mono-s/, 2 files)
+    https://github.com/iaolo/iA-Fonts
+  iA Writer Quattro S (fonts/ia-writer-quattro-s/, 2 files)
+    https://github.com/iaolo/iA-Fonts
+  IBM Plex Mono (fonts/ibm-plex-mono/, 4 files)
+    https://github.com/IBM/plex
+  IBM Plex Sans (fonts/ibm-plex-sans/, 4 files)
+    https://github.com/IBM/plex
+  Instrument Sans (fonts/instrument-sans/, 4 files)
+    https://github.com/Instrument/instrument-sans
+  Instrument Serif (fonts/instrument-serif/, 1 file)
+    https://github.com/Instrument/instrument-serif
+  JetBrains Mono (fonts/jetbrains-mono/, 4 files)
+    https://github.com/JetBrains/JetBrainsMono
+  Lilex (fonts/lilex/, 4 files)
+    https://github.com/mishamyrt/Lilex
+  Literata (fonts/literata/, 4 files)
+    https://github.com/googlefonts/literata
+  Manrope (fonts/manrope/, 4 files)
+    https://github.com/googlefonts/manrope
+  Martian Mono (fonts/martian-mono/, 4 files)
+    https://github.com/googlefonts/mono
+  Newsreader 16pt (fonts/newsreader/, 4 files)
+    https://github.com/productiontype/Newsreader
+  Public Sans (fonts/public-sans/, 4 files)
+    https://github.com/googlefonts/public-sans
+  Red Hat Mono (fonts/red-hat-mono/, 4 files)
+    https://github.com/googlefonts/RedHatFont
+  Schibsted Grotesk (fonts/schibsted-grotesk/, 4 files)
+    https://github.com/googlefonts/schibsted-grotesk
+  Source Code Pro (fonts/source-code-pro/, 4 files)
+    https://github.com/adobe-fonts/source-code-pro
+  Source Sans 3 (fonts/source-sans-3/, 4 files)
+    https://github.com/adobe-fonts/source-sans
+  Space Grotesk (fonts/space-grotesk/, 3 files)
+    https://github.com/floriankarsten/space-grotesk
+  Space Mono (fonts/space-mono/, 2 files)
+    https://github.com/googlefonts/spacemono
+  Spline Sans Mono (fonts/spline-sans-mono/, 4 files)
+    https://github.com/googlefonts/SplineSansMono
+  Work Sans (fonts/work-sans/, 4 files)
+    https://github.com/weiweihuanghuang/Work-Sans
+  Zilla Slab (fonts/zilla-slab/, 4 files)
+    https://github.com/mozilla/zilla-slab
+    files from https://github.com/google/fonts (ofl/zillaslab)
+
+skills/gpui-taste/ takes ideas, not text, from Leonxlnx/taste-skill and uizze's
+anti-UI-slop guidance. The Simple design system is an original system informed by the
+public design principles of Microsoft Fluent, Apple's Human Interface Guidelines and
+Google Material; it copies none of their assets or tokens.
+
+Rule examples in skills/gpui-guidance/ are written against the public APIs of
+gpui-kit (Apache-2.0) and GPUI (Apache-2.0, Zed Industries).

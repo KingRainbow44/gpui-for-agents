@@ -1,0 +1,21 @@
+{
+  "family": "iA Writer Duo S",
+  "files": [
+    {
+      "file": "iAWriterDuoS-Regular.ttf",
+      "weight": 400,
+      "sha256": "454a20d2b4569ba66810f0f710bb022065cbaac11c82fdcef677545ab27329f2",
+      "url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Duo/Static/iAWriterDuoS-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "iAWriterDuoS-Bold.ttf",
+      "weight": 700,
+      "sha256": "779963585007973753ba1c4aa85d67b21c29854c1f9730411d80dc0c879b0908",
+      "url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Duo/Static/iAWriterDuoS-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/iaolo/iA-Fonts/c6588670c71e9ac628acc27b72cde4bf12726b7f/iA%20Writer%20Duo/LICENSE.md",
+  "upstream": "https://github.com/iaolo/iA-Fonts"
+}

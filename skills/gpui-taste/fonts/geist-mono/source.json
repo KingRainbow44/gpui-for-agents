@@ -1,0 +1,35 @@
+{
+  "family": "Geist Mono",
+  "files": [
+    {
+      "file": "GeistMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "5a0de4b3d54ab272f76a1d8c84b7fb24c67bbec6591d5300e61c7bc10094b6c8",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/GeistMono/ttf/GeistMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "GeistMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "6fa6a795c17a11bcbef410f52a853e8503f8e25d92762d202d907c54f5c0c0fb",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/GeistMono/ttf/GeistMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "GeistMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "fd16d1b58c2178315d110eb399a92cb02bac80f8250e0b58a605fe96ee257364",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/GeistMono/ttf/GeistMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "GeistMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "325de0913317e63c9b0084d3f571c6d1c9279e776e9260c62be19e1c12d1be3c",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/fonts/GeistMono/ttf/GeistMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/OFL.txt",
+  "upstream": "https://github.com/vercel/geist-font"
+}

@@ -1,0 +1,35 @@
+{
+  "family": "Public Sans",
+  "files": [
+    {
+      "file": "PublicSans-Regular.ttf",
+      "weight": 400,
+      "sha256": "b577e9bc9887284e90aae5ad0699689ce36b5cd96207efbec68f77f8aed88379",
+      "url": "https://raw.githubusercontent.com/googlefonts/public-sans/e40fcf567e44b4f5f08a658247663275fa1ad741/fonts/ttf/PublicSans-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "PublicSans-Medium.ttf",
+      "weight": 500,
+      "sha256": "ca804b5c7569a59f1507c5d3e1aa389c354bf2ae6b864bc537fa7672d28469d6",
+      "url": "https://raw.githubusercontent.com/googlefonts/public-sans/e40fcf567e44b4f5f08a658247663275fa1ad741/fonts/ttf/PublicSans-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "PublicSans-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "9f537d607dc78450841dc31c401e3c4ba7a0ba7217e8b34c1be684a983806399",
+      "url": "https://raw.githubusercontent.com/googlefonts/public-sans/e40fcf567e44b4f5f08a658247663275fa1ad741/fonts/ttf/PublicSans-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "PublicSans-Bold.ttf",
+      "weight": 700,
+      "sha256": "bddd96a0bcd49b292524b4beff57d770ce97482fb3f84b788959422e06b863a6",
+      "url": "https://raw.githubusercontent.com/googlefonts/public-sans/e40fcf567e44b4f5f08a658247663275fa1ad741/fonts/ttf/PublicSans-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/public-sans/e40fcf567e44b4f5f08a658247663275fa1ad741/OFL.txt",
+  "upstream": "https://github.com/googlefonts/public-sans"
+}

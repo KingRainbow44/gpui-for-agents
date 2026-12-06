@@ -1,0 +1,175 @@
+[
+ {
+  "when": {
+   "palette": [
+    "glacier",
+    "harbor"
+   ],
+   "signature": [
+    "mono-labels",
+    "stamp-badges",
+    "numeral-display"
+   ]
+  },
+  "why": "a cool neutral palette needs a structural signature, or it reads as stock SaaS"
+ },
+ {
+  "when": {
+   "type": [
+    "geist",
+    "system"
+   ],
+   "signature": [
+    "mono-labels",
+    "stamp-badges",
+    "numeral-display"
+   ]
+  },
+  "why": "geist and the system face have no voice of their own and need a structural signature"
+ },
+ {
+  "when": {
+   "palette": [
+    "glacier",
+    "harbor"
+   ],
+   "type": [
+    "geist",
+    "system",
+    "plex",
+    "public"
+   ],
+   "radius": [
+    "soft"
+   ]
+  },
+  "why": "cool grey, a neutral grotesk and a soft radius is the stock SaaS hand"
+ },
+ {
+  "when": {
+   "palette": [
+    "carbon-mono",
+    "newsprint"
+   ],
+   "signature": [
+    "ink-rule"
+   ]
+  },
+  "why": "the palette already rules in ink, so ink-rule would not show"
+ },
+ {
+  "when": {
+   "type": [
+    "editorial",
+    "instrument",
+    "manrope-fraunces",
+    "schibsted-literata",
+    "slab"
+   ],
+   "signature": [
+    "mono-labels"
+   ]
+  },
+  "why": "a serif display, a sans and mono labels is three voices"
+ },
+ {
+  "when": {
+   "type": [
+    "mono-first",
+    "humanist-mono"
+   ],
+   "signature": [
+    "mono-labels"
+   ]
+  },
+  "why": "the titles are already monospace, so mono labels would not show"
+ },
+ {
+  "when": {
+   "signature": [
+    "hard-shadow"
+   ],
+   "radius": [
+    "round"
+   ]
+  },
+  "why": "a hard shadow never pairs with a round radius"
+ },
+ {
+  "when": {
+   "signature": [
+    "hard-shadow"
+   ],
+   "skeleton": [
+    "dark-first",
+    "coloured-ground"
+   ]
+  },
+  "why": "a hard shadow needs a light ground to fall on"
+ },
+ {
+  "when": {
+   "signature": [
+    "inverted-sidebar"
+   ],
+   "layout": [
+    "command-first",
+    "stacked-utility",
+    "timeline",
+    "board",
+    "table-with-drawer",
+    "inspector-right"
+   ]
+  },
+  "why": "inverted-sidebar needs a layout with a navigation rail"
+ },
+ {
+  "when": {
+   "signature": [
+    "margin-notes"
+   ],
+   "layout": [
+    "stacked-utility",
+    "board",
+    "table-with-drawer"
+   ]
+  },
+  "why": "margin-notes needs a reading column to hang its gutter on"
+ },
+ {
+  "when": {
+   "signature": [
+    "ledger-lines"
+   ],
+   "layout": [
+    "board"
+   ]
+  },
+  "why": "a board is made of tiles; ledger-lines removes them"
+ },
+ {
+  "when": {
+   "signature": [
+    "bracket-focus"
+   ],
+   "radius": [
+    "round"
+   ]
+  },
+  "why": "bracket-focus draws square outlines and fights a round radius"
+ },
+ {
+  "when": {
+   "signature": [
+    "ledger-lines",
+    "mono-labels",
+    "margin-notes",
+    "folio-header"
+   ],
+   "layout": [
+    "rail-list-detail"
+   ]
+  },
+  "why": "a text-only navigation signature cannot run rail-list-detail's icon-only rail"
+ }
+]

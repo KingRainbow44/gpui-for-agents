@@ -1,0 +1,28 @@
+{
+  "family": "Fraunces 9pt",
+  "files": [
+    {
+      "file": "Fraunces9pt-Regular.ttf",
+      "weight": 400,
+      "sha256": "54f7ec6290e8ddb967e1ebddd2cadb706d6b448254e3489c04f2bcd265db5fa2",
+      "url": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/fonts/ttf/Fraunces9pt-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "Fraunces9pt-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "b0959bfeb942f2a4dcd929a728f8010e4e5369b709c894a592a0bf5e454fc451",
+      "url": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/fonts/ttf/Fraunces9pt-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "Fraunces9pt-Bold.ttf",
+      "weight": 700,
+      "sha256": "f27f6cf1c5f4454c257cbaa564199ef2e74462f55c43c9087b9a7636445a71cd",
+      "url": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/fonts/ttf/Fraunces9pt-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/OFL.txt",
+  "upstream": "https://github.com/undercasetype/Fraunces"
+}

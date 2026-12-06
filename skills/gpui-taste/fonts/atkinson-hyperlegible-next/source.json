@@ -1,0 +1,35 @@
+{
+  "family": "Atkinson Hyperlegible Next",
+  "files": [
+    {
+      "file": "AtkinsonHyperlegibleNext-Regular.ttf",
+      "weight": 400,
+      "sha256": "88ed5c31a71584c7772963b02d04bef1eb7e3d2e9c8b9cb204339b1f82cf432c",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/ttf/AtkinsonHyperlegibleNext-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleNext-Medium.ttf",
+      "weight": 500,
+      "sha256": "dd50b08b3c560846097d23baaaf6a97ffa20dd077115d23c59df68083b9ea05e",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/ttf/AtkinsonHyperlegibleNext-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleNext-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "8e2fff779f35ac25239656bb0f3b2bd35959a2009e3dd21a12141c3b9030362b",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/ttf/AtkinsonHyperlegibleNext-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "AtkinsonHyperlegibleNext-Bold.ttf",
+      "weight": 700,
+      "sha256": "994414047df66bb4998d01c1cb1eeb4a2ddc4622d1aa56bbb8adbeca7645b041",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/ttf/AtkinsonHyperlegibleNext-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/OFL.txt",
+  "upstream": "https://github.com/googlefonts/atkinson-hyperlegible-next"
+}

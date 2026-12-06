@@ -1,0 +1,14 @@
+{
+  "family": "Instrument Serif",
+  "files": [
+    {
+      "file": "InstrumentSerif-Regular.ttf",
+      "weight": 400,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+      "url": "https://raw.githubusercontent.com/Instrument/instrument-serif/65c0ef225f386a3c7e87570a4aa9cc0262c2fd81/fonts/ttf/InstrumentSerif-Regular.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/Instrument/instrument-serif/65c0ef225f386a3c7e87570a4aa9cc0262c2fd81/OFL.txt",
+  "upstream": "https://github.com/Instrument/instrument-serif"
+}

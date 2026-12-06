@@ -1,0 +1,35 @@
+{
+  "family": "Lilex",
+  "files": [
+    {
+      "file": "Lilex-Regular.ttf",
+      "weight": 400,
+      "sha256": "511e5093b256b1cd1a02b8b6175d93a899e0ac3d3ca7af957ae798894097cb5c",
+      "url": "https://raw.githubusercontent.com/mishamyrt/Lilex/0ce96ae621586c86ae21b0faa526df31c974b4e4/fonts/Lilex/ttf/Lilex-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "Lilex-Medium.ttf",
+      "weight": 500,
+      "sha256": "81979fed1ad4d476cae7e50325c28af72850a2bdb136fd87f1209eb0ffe7af17",
+      "url": "https://raw.githubusercontent.com/mishamyrt/Lilex/0ce96ae621586c86ae21b0faa526df31c974b4e4/fonts/Lilex/ttf/Lilex-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "Lilex-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "e6a06a3d3608aa6312798f5495a8cdd0b306632bf236f616bbc45b0b41c9507c",
+      "url": "https://raw.githubusercontent.com/mishamyrt/Lilex/0ce96ae621586c86ae21b0faa526df31c974b4e4/fonts/Lilex/ttf/Lilex-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "Lilex-Bold.ttf",
+      "weight": 700,
+      "sha256": "c67d3ea85f9777c3fdc0bd891c242c35da98c075023bfc2534b91e4a8cd01d99",
+      "url": "https://raw.githubusercontent.com/mishamyrt/Lilex/0ce96ae621586c86ae21b0faa526df31c974b4e4/fonts/Lilex/ttf/Lilex-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/mishamyrt/Lilex/0ce96ae621586c86ae21b0faa526df31c974b4e4/OFL.txt",
+  "upstream": "https://github.com/mishamyrt/Lilex"
+}

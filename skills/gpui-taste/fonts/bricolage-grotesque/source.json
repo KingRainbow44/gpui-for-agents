@@ -1,0 +1,35 @@
+{
+  "family": "Bricolage Grotesque",
+  "files": [
+    {
+      "file": "BricolageGrotesque-Regular.ttf",
+      "weight": 400,
+      "sha256": "dcfe24ee4e7aa40aa13a91837acca9b170befd4dbbbcf9e084a0db1c1676e06f",
+      "url": "https://raw.githubusercontent.com/googlefonts/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/fonts/ttf/BricolageGrotesque-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "BricolageGrotesque-Medium.ttf",
+      "weight": 500,
+      "sha256": "1dd2a3b41e0ce8eff2d9000ce8e79e8a5d9d2f0b22f4e27dc8c59e94894fe50a",
+      "url": "https://raw.githubusercontent.com/googlefonts/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/fonts/ttf/BricolageGrotesque-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "BricolageGrotesque-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "25534ff95de6305903a3f74b237f07d9e32adefec13d0f0a0d99a4b820c6a8cf",
+      "url": "https://raw.githubusercontent.com/googlefonts/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/fonts/ttf/BricolageGrotesque-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "BricolageGrotesque-Bold.ttf",
+      "weight": 700,
+      "sha256": "f83cb3f1ddb91bdb02868eeddb4f817b326aef993f96fe6f8a3b40b0f31c689b",
+      "url": "https://raw.githubusercontent.com/googlefonts/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/fonts/ttf/BricolageGrotesque-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/bricolage/84745e5b96261ae5f8c6c856e262fe78d1d6efdd/OFL.txt",
+  "upstream": "https://github.com/googlefonts/bricolage"
+}

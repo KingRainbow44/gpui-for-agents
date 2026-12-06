@@ -1,0 +1,21 @@
+{
+  "family": "Space Mono",
+  "files": [
+    {
+      "file": "SpaceMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "95837e182baeeada83368f7748db28357f0a1b75c6b84ff7065b5edf933c8e18",
+      "url": "https://raw.githubusercontent.com/googlefonts/spacemono/329858c2c4dbd3476f972a4ae00624b018cf4b81/fonts/ttf/SpaceMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "SpaceMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "405e73d41afb7e5906efce206a326af5c956f38e255f35421c260e861e599c59",
+      "url": "https://raw.githubusercontent.com/googlefonts/spacemono/329858c2c4dbd3476f972a4ae00624b018cf4b81/fonts/ttf/SpaceMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/spacemono/329858c2c4dbd3476f972a4ae00624b018cf4b81/OFL.txt",
+  "upstream": "https://github.com/googlefonts/spacemono"
+}

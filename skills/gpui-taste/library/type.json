@@ -1,0 +1,277 @@
+[
+  {
+    "id": "plex",
+    "kinds": {
+      "editor": 3,
+      "data": 3,
+      "utility": 2
+    },
+    "ui": "IBM Plex Sans",
+    "display": "IBM Plex Sans",
+    "mono": "Lilex",
+    "display_weight": 600,
+    "mood": [
+      "technical",
+      "calm"
+    ],
+    "files": "IBM Plex Sans (OFL, github.com/IBM/plex; Plex is a Reserved Font Name); Lilex (OFL, github.com/mishamyrt/Lilex).",
+    "note": "Plex has squared curves that hold up at 12px. Lilex is Plex Mono with ligatures; both share metrics, so mono numbers sit level with UI text."
+  },
+  {
+    "id": "geist",
+    "kinds": {
+      "editor": 3,
+      "utility": 2,
+      "data": 2
+    },
+    "ui": "Geist",
+    "display": "Geist",
+    "mono": "Geist Mono",
+    "display_weight": 600,
+    "mood": [
+      "precise",
+      "quiet"
+    ],
+    "files": "Geist and Geist Mono (OFL, github.com/vercel/geist-font).",
+    "note": "Tight and exact. Needs a strong signature, on its own it reads as every dev tool from 2024."
+  },
+  {
+    "id": "editorial",
+    "kinds": {
+      "library": 3,
+      "personal": 3,
+      "comms": 1
+    },
+    "ui": "Source Sans 3",
+    "display": "Newsreader 16pt",
+    "mono": "Source Code Pro",
+    "display_weight": 500,
+    "mood": [
+      "literary",
+      "warm"
+    ],
+    "files": "Source Sans 3, Source Code Pro (OFL, github.com/adobe-fonts; Source is a Reserved Font Name); Newsreader 16pt (OFL, github.com/productiontype/Newsreader).",
+    "note": "Serif display for view titles and reading surfaces only. Controls, menus and lists stay in the sans. The bundled Newsreader is the static 16pt optical cut, so its family name is Newsreader 16pt."
+  },
+  {
+    "id": "instrument",
+    "kinds": {
+      "creative": 3,
+      "library": 2,
+      "personal": 1
+    },
+    "ui": "Instrument Sans",
+    "display": "Instrument Serif",
+    "mono": "JetBrains Mono",
+    "display_weight": 400,
+    "mood": [
+      "fashion",
+      "editorial",
+      "sharp"
+    ],
+    "files": "Instrument Sans, Instrument Serif (OFL, github.com/Instrument); JetBrains Mono (OFL).",
+    "note": "Instrument Serif only exists at 400: set it large (28px and up) or not at all."
+  },
+  {
+    "id": "atkinson",
+    "kinds": {
+      "utility": 2,
+      "personal": 2,
+      "comms": 2,
+      "data": 1
+    },
+    "ui": "Atkinson Hyperlegible Next",
+    "display": "Atkinson Hyperlegible Next",
+    "mono": "Atkinson Hyperlegible Mono",
+    "display_weight": 700,
+    "mood": [
+      "friendly",
+      "plain",
+      "accessible"
+    ],
+    "files": "Atkinson Hyperlegible Next and Mono (OFL, Braille Institute via Google Fonts).",
+    "note": "Built so 1/l/I and 0/O never collide. The pick when the audience includes low-vision users."
+  },
+  {
+    "id": "space",
+    "kinds": {
+      "game": 3,
+      "creative": 2,
+      "data": 1
+    },
+    "ui": "DM Sans",
+    "display": "Space Grotesk",
+    "mono": "Space Mono",
+    "display_weight": 700,
+    "mood": [
+      "playful",
+      "technical"
+    ],
+    "files": "DM Sans, Space Grotesk, Space Mono (OFL, Google Fonts).",
+    "note": "Space Grotesk's quirky g and y carry the personality; keep it to titles and numbers. Its static cuts have no 600, so titles take 700. Space Mono is 400 and 700 only."
+  },
+  {
+    "id": "manrope-fraunces",
+    "kinds": {
+      "personal": 3,
+      "library": 2,
+      "comms": 1
+    },
+    "ui": "Manrope",
+    "display": "Fraunces 9pt",
+    "mono": "IBM Plex Mono",
+    "display_weight": 600,
+    "mood": [
+      "warm",
+      "soft"
+    ],
+    "files": "Manrope (OFL, github.com/googlefonts/manrope); Fraunces 9pt (OFL, github.com/undercasetype/Fraunces); IBM Plex Mono (OFL; Plex is a Reserved Font Name).",
+    "note": "Fraunces is a soft wonky serif. The bundled statics are its 9pt optical cut (family name Fraunces 9pt, no 500): sturdy at title size, so keep it to the one display line."
+  },
+  {
+    "id": "public",
+    "kinds": {
+      "utility": 3,
+      "data": 2,
+      "comms": 1
+    },
+    "ui": "Public Sans",
+    "display": "Public Sans",
+    "mono": "Red Hat Mono",
+    "display_weight": 700,
+    "mood": [
+      "civic",
+      "neutral",
+      "sturdy"
+    ],
+    "files": "Public Sans (OFL, USWDS); Red Hat Mono (OFL).",
+    "note": "Utilitarian on purpose. Heavier display weight gives it a voice. Red Hat Mono draws Regular when asked for 500."
+  },
+  {
+    "id": "schibsted-literata",
+    "kinds": {
+      "library": 3,
+      "comms": 2,
+      "personal": 1
+    },
+    "ui": "Schibsted Grotesk",
+    "display": "Literata",
+    "mono": "Spline Sans Mono",
+    "display_weight": 600,
+    "mood": [
+      "news",
+      "reading"
+    ],
+    "files": "Schibsted Grotesk, Literata, Spline Sans Mono (OFL, Google Fonts).",
+    "note": "Literata was drawn for long-form screen reading: give it the article or document body, not just titles."
+  },
+  {
+    "id": "bricolage",
+    "kinds": {
+      "creative": 3,
+      "game": 2
+    },
+    "ui": "Hanken Grotesk",
+    "display": "Bricolage Grotesque",
+    "mono": "Martian Mono",
+    "display_weight": 700,
+    "mood": [
+      "loud",
+      "graphic"
+    ],
+    "files": "Hanken Grotesk, Bricolage Grotesque, Martian Mono (OFL, Google Fonts).",
+    "note": "Bricolage at 700 is a poster face. One title per view."
+  },
+  {
+    "id": "mono-first",
+    "kinds": {
+      "editor": 2,
+      "data": 1,
+      "game": 1
+    },
+    "ui": "IBM Plex Sans",
+    "display": "JetBrains Mono",
+    "mono": "JetBrains Mono",
+    "display_weight": 700,
+    "mood": [
+      "terminal",
+      "raw"
+    ],
+    "files": "IBM Plex Sans (OFL, github.com/IBM/plex; Plex is a Reserved Font Name); JetBrains Mono (OFL, github.com/JetBrains/JetBrainsMono).",
+    "note": "Monospace titles and labels, a squared sans for reading. The display face carries the voice, so it appears on every view title."
+  },
+  {
+    "id": "system",
+    "kinds": {
+      "utility": 1
+    },
+    "ui": ".SystemUIFont",
+    "display": ".SystemUIFont",
+    "mono": null,
+    "display_weight": 600,
+    "mood": [
+      "native"
+    ],
+    "files": "None. Uses the platform face; see the Simple system's per-OS font table.",
+    "note": "The no-bundle option: nothing to ship or register. Kit picks the platform mono. Tasteful with the system face must lean on palette, signature and layout."
+  },
+  {
+    "id": "condensed",
+    "kinds": {
+      "data": 2,
+      "game": 2,
+      "utility": 1,
+      "creative": 1
+    },
+    "ui": "Barlow",
+    "display": "Barlow Semi Condensed",
+    "mono": "JetBrains Mono",
+    "display_weight": 600,
+    "mood": [
+      "industrial",
+      "dense"
+    ],
+    "files": "Barlow, Barlow Semi Condensed (OFL, github.com/jpt/barlow); JetBrains Mono (OFL).",
+    "note": "Road-sign proportions. The semi-condensed cut fits long column headers and view titles in narrow panes; body stays in regular Barlow."
+  },
+  {
+    "id": "slab",
+    "kinds": {
+      "library": 2,
+      "comms": 2,
+      "personal": 1,
+      "utility": 1
+    },
+    "ui": "Work Sans",
+    "display": "Zilla Slab",
+    "mono": "IBM Plex Mono",
+    "display_weight": 600,
+    "mood": [
+      "sturdy",
+      "print"
+    ],
+    "files": "Work Sans (OFL, github.com/weiweihuanghuang/Work-Sans); Zilla Slab (OFL, github.com/mozilla/zilla-slab); IBM Plex Mono (OFL; Plex is a Reserved Font Name).",
+    "note": "A slab title over a plain sans: reads as a printed form or a catalogue card. Slab for titles and key figures only."
+  },
+  {
+    "id": "humanist-mono",
+    "kinds": {
+      "editor": 2,
+      "personal": 1,
+      "library": 1
+    },
+    "ui": "iA Writer Quattro S",
+    "display": "iA Writer Duo S",
+    "mono": "iA Writer Mono S",
+    "display_weight": 700,
+    "ui_weights": [
+      400
+    ],
+    "mood": [
+      "writerly",
+      "typewriter"
+    ],
+    "files": "iA Writer Quattro S, Duo S and Mono S (OFL, github.com/iaolo/iA-Fonts; iA Writer is a Reserved Font Name).",
+    "note": "Three widths of one typewriter-born design: four-width Quattro for UI, two-width Duo for titles, Mono for code. For writing tools. Quattro S draws in Regular only under GPUI (its Bold file reports weight 400), so UI rank comes from size and colour; Duo S and Mono S have 400 and 700."
+  }
+]

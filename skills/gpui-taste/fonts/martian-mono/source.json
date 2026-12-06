@@ -1,0 +1,35 @@
+{
+  "family": "Martian Mono",
+  "files": [
+    {
+      "file": "MartianMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "f3c7b249cb661e92bcd2a7cd15147855a1227904690829865e5213110e3b139a",
+      "url": "https://raw.githubusercontent.com/googlefonts/mono/8babba8a76cabf54543dca3a994d7af85e425f98/fonts/ttf/MartianMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "MartianMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "51c5521f72c0767b2be1aab1e084cbeace9943ffece5b2d3c77397d042ffdc29",
+      "url": "https://raw.githubusercontent.com/googlefonts/mono/8babba8a76cabf54543dca3a994d7af85e425f98/fonts/ttf/MartianMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "MartianMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "625aea370e816fd27eb9692e31a51712f9ee8ccbf7e1d97913712ad564596fdf",
+      "url": "https://raw.githubusercontent.com/googlefonts/mono/8babba8a76cabf54543dca3a994d7af85e425f98/fonts/ttf/MartianMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "MartianMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "179579d82a88dfa4e922956786c1316ab83a9a592b48d6007a7c3e974efc1fc6",
+      "url": "https://raw.githubusercontent.com/googlefonts/mono/8babba8a76cabf54543dca3a994d7af85e425f98/fonts/ttf/MartianMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/mono/8babba8a76cabf54543dca3a994d7af85e425f98/OFL.txt",
+  "upstream": "https://github.com/googlefonts/mono"
+}

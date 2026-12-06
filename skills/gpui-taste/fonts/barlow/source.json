@@ -1,0 +1,35 @@
+{
+  "family": "Barlow",
+  "files": [
+    {
+      "file": "Barlow-Regular.ttf",
+      "weight": 400,
+      "sha256": "95aa02c7c43096e0dd44d787ba6216864a67157e402adab59b35572e0c1577ea",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlow/Barlow-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "Barlow-Medium.ttf",
+      "weight": 500,
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlow/Barlow-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "Barlow-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlow/Barlow-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "Barlow-Bold.ttf",
+      "weight": 700,
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlow/Barlow-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlow/OFL.txt",
+  "upstream": "https://github.com/googlefonts/barlow"
+}

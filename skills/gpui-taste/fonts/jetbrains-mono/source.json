@@ -1,0 +1,35 @@
+{
+  "family": "JetBrains Mono",
+  "files": [
+    {
+      "file": "JetBrainsMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "0ca830b4ec5ff8da6c25b98625575e6fcc60f0fa740015228b7c07c59604d433",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "JetBrainsMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "202a64623dfb597d90eae18016c2f84ad099ff321c64b95d165007f9896d60b3",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "JetBrainsMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "995a0a966140bd96d438127c82ced5b0c9b073401ab14ae5a68f954e8030338d",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "JetBrainsMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "253121aaa87732633cda149dca4256fa9584a16d97b9d7c7d94b8f26435058f6",
+      "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/OFL.txt",
+  "upstream": "https://github.com/JetBrains/JetBrainsMono"
+}

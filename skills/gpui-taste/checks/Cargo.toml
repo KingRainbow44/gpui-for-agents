@@ -1,0 +1,20 @@
+[package]
+name = "gpui-taste-checks"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Loads both theme.json files, resolves the bundled fonts (fonts.rs), compiles the snippets
+# (gen.py writes them to examples/). Not part of the skill.
+[lib]
+path = "lib.rs"
+
+[[test]]
+name = "fonts"
+path = "fonts.rs"
+harness = false
+
+[dependencies]
+anyhow = "1"
+serde_json = "1"
+gpui-kit = { version = "=0.12.0", features = ["test-support"] }

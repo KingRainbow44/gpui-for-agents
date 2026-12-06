@@ -1,0 +1,35 @@
+{
+  "family": "DM Sans",
+  "files": [
+    {
+      "file": "DMSans-Regular.ttf",
+      "weight": 400,
+      "sha256": "a95a338942aa357145427be7c963ff691f9fe859c3512d9c0483e1914d57a208",
+      "url": "https://raw.githubusercontent.com/googlefonts/dm-fonts/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/fonts/ttf/DMSans-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "DMSans-Medium.ttf",
+      "weight": 500,
+      "sha256": "26af1a05d62906ffc3316ee6b4cbaf7ae86a1e607c5b9d89c64ec37f85063fbf",
+      "url": "https://raw.githubusercontent.com/googlefonts/dm-fonts/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/fonts/ttf/DMSans-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "DMSans-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "52897fabe96fa9dfe59b52681b57493f6bdce268ca3add5b82d701460ecc100d",
+      "url": "https://raw.githubusercontent.com/googlefonts/dm-fonts/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/fonts/ttf/DMSans-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "DMSans-Bold.ttf",
+      "weight": 700,
+      "sha256": "6a6924b35d757e32b21d611733d5b9a7bb6234b07b75334b0e2d2359985b26ee",
+      "url": "https://raw.githubusercontent.com/googlefonts/dm-fonts/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/fonts/ttf/DMSans-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/dm-fonts/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/OFL.txt",
+  "upstream": "https://github.com/googlefonts/dm-fonts"
+}

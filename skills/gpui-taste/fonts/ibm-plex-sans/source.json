@@ -1,0 +1,35 @@
+{
+  "family": "IBM Plex Sans",
+  "files": [
+    {
+      "file": "IBMPlexSans-Regular.ttf",
+      "weight": 400,
+      "sha256": "b47ebd72b5ce53b60f909033ff84d6fc12358cc147e2981f8c321ad3f36246b6",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexSans-Medium.ttf",
+      "weight": 500,
+      "sha256": "a494d5a69fa094f7071a9ffbc98e86c85337d1a29f3fc1ff7c2e1c46161ddf27",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexSans-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "c51119b25f4a296da2b66edf3201b9aa1735091ed7efc1fca0313346f3851a4d",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "IBMPlexSans-Bold.ttf",
+      "weight": 700,
+      "sha256": "22f59d358e8b9b9fb38ac6ee26a7ea7263ffa1c89a9056c101acff5add91f5d6",
+      "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans/LICENSE.txt",
+  "upstream": "https://github.com/IBM/plex"
+}

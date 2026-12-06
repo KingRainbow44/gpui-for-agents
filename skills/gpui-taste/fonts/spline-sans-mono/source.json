@@ -1,0 +1,35 @@
+{
+  "family": "Spline Sans Mono",
+  "files": [
+    {
+      "file": "SplineSansMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "79384820b543bd4f52dff46c2da4ddca4bb5131ee3bcba4a6d17a5609351a098",
+      "url": "https://raw.githubusercontent.com/googlefonts/SplineSansMono/b167db03b7d7ae754bf7071c13415e7aeee7d073/fonts/ttf/SplineSansMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "SplineSansMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "b886cfdc33262b7c1c0da4fb6faf354d94dc65ec34b5cc7f5d8bb6a5aa1ca6d8",
+      "url": "https://raw.githubusercontent.com/googlefonts/SplineSansMono/b167db03b7d7ae754bf7071c13415e7aeee7d073/fonts/ttf/SplineSansMono-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "SplineSansMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "a27402b5b37d4151ba7cbe41707b710e2fe2005c545feb79fa19ee5503350859",
+      "url": "https://raw.githubusercontent.com/googlefonts/SplineSansMono/b167db03b7d7ae754bf7071c13415e7aeee7d073/fonts/ttf/SplineSansMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "SplineSansMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "9d17d41f75c8efdbc592f851ac3c9ed7486b8a472b4047c7ae518212cbd0d093",
+      "url": "https://raw.githubusercontent.com/googlefonts/SplineSansMono/b167db03b7d7ae754bf7071c13415e7aeee7d073/fonts/ttf/SplineSansMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/SplineSansMono/b167db03b7d7ae754bf7071c13415e7aeee7d073/OFL.txt",
+  "upstream": "https://github.com/googlefonts/SplineSansMono"
+}

@@ -1,0 +1,35 @@
+{
+  "family": "Barlow Semi Condensed",
+  "files": [
+    {
+      "file": "BarlowSemiCondensed-Regular.ttf",
+      "weight": 400,
+      "sha256": "e8c7242f612b13d026e18a94b63b0fd079e91a3faf009d1b6981dbb5f16d1153",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlowsemicondensed/BarlowSemiCondensed-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "BarlowSemiCondensed-Medium.ttf",
+      "weight": 500,
+      "sha256": "4998b693a190b76f2b11315844345a8546c1e2e6a320905507a9eed04edf8b48",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlowsemicondensed/BarlowSemiCondensed-Medium.ttf",
+      "variable": false
+    },
+    {
+      "file": "BarlowSemiCondensed-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "bd299f4bc5b44d30be8d42e9bad3a5df7d66af1cd55d0ed72a8b8916360a1424",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlowsemicondensed/BarlowSemiCondensed-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "BarlowSemiCondensed-Bold.ttf",
+      "weight": 700,
+      "sha256": "5bd6757e459a110da81b44532f0f43058e2dab2401688abca84f2fdbde193cbb",
+      "url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/barlowsemicondensed/OFL.txt",
+  "upstream": "https://github.com/googlefonts/barlow"
+}

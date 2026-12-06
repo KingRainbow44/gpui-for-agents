@@ -1,0 +1,81 @@
+{
+ "id": "strata",
+ "name": "Strata",
+ "skeleton": "airy-light",
+ "content": "raised",
+ "note": "Strata: one cool-tinted neutral family in three tones, one accent tint, system font. See DESIGN.md.",
+ "light": {
+  "bg": "#F1F3F5",
+  "surface": "#E5E8EB",
+  "raised": "#FFFFFF",
+  "rail": "#EAEDF0",
+  "ink": "#181B1F",
+  "muted": "#596069",
+  "border": "#D2D6DB"
+ },
+ "dark": {
+  "bg": "#1A1C1F",
+  "surface": "#2E3237",
+  "raised": "#25282C",
+  "rail": "#1F2225",
+  "ink": "#ECEEF0",
+  "muted": "#A2A8B0",
+  "border": "#3B4046"
+ },
+ "status": {
+  "light": {
+   "danger": "#B3261E",
+   "success": "#1F7A3D",
+   "warning": "#8A5A00",
+   "info": "#3D4753"
+  },
+  "dark": {
+   "danger": "#F28B82",
+   "success": "#6CCB8A",
+   "warning": "#F0B454",
+   "info": "#AEB8C4"
+  }
+ },
+ "tints": {
+  "steel": {
+   "light": {
+    "accent": "#3A6185",
+    "accent_ink": "#FFFFFF"
+   },
+   "dark": {
+    "accent": "#8CB4DC",
+    "accent_ink": "#0F1E2C"
+   }
+  },
+  "teal": {
+   "light": {
+    "accent": "#2B6B6B",
+    "accent_ink": "#FFFFFF"
+   },
+   "dark": {
+    "accent": "#7CC4C2",
+    "accent_ink": "#0A2221"
+   }
+  },
+  "iris": {
+   "light": {
+    "accent": "#46558A",
+    "accent_ink": "#FFFFFF"
+   },
+   "dark": {
+    "accent": "#A9B6E8",
+    "accent_ink": "#131A33"
+   }
+  },
+  "graphite": {
+   "light": {
+    "accent": "#3D4753",
+    "accent_ink": "#FFFFFF"
+   },
+   "dark": {
+    "accent": "#C5CDD6",
+    "accent_ink": "#15191E"
+   }
+  }
+ }
+}

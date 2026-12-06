@@ -1,0 +1,36 @@
+{
+  "family": "Red Hat Mono",
+  "files": [
+    {
+      "file": "RedHatMono-Regular.ttf",
+      "weight": 400,
+      "sha256": "5b884e3130d8785d46c25688a5cc746613e4ce51dfdcfe9ef1e1e9236342570a",
+      "url": "https://raw.githubusercontent.com/googlefonts/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/fonts/Mono/RedHatMono/ttf/RedHatMono-Regular.ttf",
+      "variable": false
+    },
+    {
+      "file": "RedHatMono-Medium.ttf",
+      "weight": 500,
+      "sha256": "9d2448cbbd74afe9825c9543a5d597d10f17ca7c76cba345f1f3acfd76fb47e6",
+      "url": "https://raw.githubusercontent.com/googlefonts/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/fonts/Mono/RedHatMono/ttf/RedHatMono-Medium.ttf",
+      "variable": false,
+      "gpui_weight": 565
+    },
+    {
+      "file": "RedHatMono-SemiBold.ttf",
+      "weight": 600,
+      "sha256": "dcaa6103c6f9624015cebc1e6251b97bd17b03ec528d079e671aa482d28d648f",
+      "url": "https://raw.githubusercontent.com/googlefonts/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/fonts/Mono/RedHatMono/ttf/RedHatMono-SemiBold.ttf",
+      "variable": false
+    },
+    {
+      "file": "RedHatMono-Bold.ttf",
+      "weight": 700,
+      "sha256": "c53a1dc7f143d698070c85e5893cd058ce551af5fa4002df847eec29aeb26d56",
+      "url": "https://raw.githubusercontent.com/googlefonts/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/fonts/Mono/RedHatMono/ttf/RedHatMono-Bold.ttf",
+      "variable": false
+    }
+  ],
+  "license_url": "https://raw.githubusercontent.com/googlefonts/RedHatFont/6bb1048a6402b0076ea04f42951ec66263cd1437/OFL.txt",
+  "upstream": "https://github.com/googlefonts/RedHatFont"
+}
